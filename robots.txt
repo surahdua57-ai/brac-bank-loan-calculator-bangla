@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://surahdua57-ai.github.io/brac-bank-loan-calculator-bangla/sitemap.xml
